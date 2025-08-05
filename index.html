@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Summary</title>
+</head>
+<body>
+    <div id="main_container" class="main_container">
+        <div id="left" class="left">
+            <h3 style="margin-top: 5%; font-size: 2rem; font-weight: 300;">Your Result</h3>
+            <div class="result-cercle">
+                <h1 style="font-size:3rem;">76</h1><br>
+                <h5 style="font-size: 1.2rem; color: rgb(202, 202, 202);">of 100</h5>
+            </div>
+            <h2 style="font-size: 3rem;">Great</h2>
+            <h5 style="font-size: 1.2rem;">You scored higher than 65% of the people who have taken these tests</h5>
+        </div>
+        <div id="right" class="right">
+            <h1>Summary</h1>
+            <div class="divs-con">
+                <div style="background-color: #fff6f7;" class="red">
+                    <div style="color: #e28584;">
+                        ⚡ Reaction
+                    </div>
+                    <div>
+                         80 <span style="color: grey;">/100</span>
+
+                    </div>
+                </div>
+                <div style="background-color: #fffaf4;" class="yellow">
+                    <div style="color: #f5b438;">
+                        🧠 Memory
+                    </div>
+                    <div>
+                        92 <span style="color: grey;">/100</span>
+
+                    </div>
+                </div>
+                <div style="background: #fffaf4;" class="green">
+                    <div style="color: #42c7a2;">
+                        💬 Verbal
+                    </div>
+                    <div>
+                        61 <span style="color: grey;">/100</span>
+                    </div>
+
+                </div>
+                <div style="background-color: #f4f4fe;" class="blue">
+                    <div style="color: #3947a7;">
+                        👀 Visual
+                    </div>
+                    <div>
+                        73 <span style="color: grey;">/100</span>
+                    </div>
+                </div>
+            </div>
+            <div onclick="toggleMove()" id="btn-con">
+                Continue
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        const buttonSwip = document.getElementById("btn-con");
+        const main_container = document.getElementById("main_container")
+
+
+        function toggleMove() {
+
+            const left = document.getElementById("left");
+           const right = document.getElementById("right");
+        
+           left.classList.toggle("moved-left")
+           right.classList.toggle("moved-right")
+        }
+        
+        
+    </script>
+</body>
+</html>
